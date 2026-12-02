@@ -168,59 +168,12 @@ HexScroll/
 
 ## Screenshots
 
-<table align="center">
-  <tr>
-    <td align="center" width="220">
-      <strong>Less scrolling.<br/>More living.</strong><br/>
-      <sub>Track usage. Set limits. Block the rot.</sub><br/><br/>
-      <img src="art/screenshots/13-home-daily-grace-window.png" width="200" alt="Home screen"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Answer the question.<br/>Earn your time.</strong><br/>
-      <sub>One quiz stands between you and the feed.</sub><br/><br/>
-      <img src="art/screenshots/05-quiz-programming.png" width="200" alt="Quiz overlay"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Wrong answer.<br/>Face the haunting.</strong><br/>
-      <sub>Unskippable. Loud. Consequential.</sub><br/><br/>
-      <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="200" alt="Haunting screen - wrong answer"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="220">
-      <strong>Choose your cap.<br/>Keep your day.</strong><br/>
-      <sub>Set a daily minute limit. App handles the stop.</sub><br/><br/>
-      <img src="art/screenshots/02-daily-limit-dialog.png" width="200" alt="Daily limit dialog"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Still cursed.<br/>Skip the quiz.</strong><br/>
-      <sub>Cooldown fires immediately if you try again.</sub><br/><br/>
-      <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="200" alt="Still cursed haunting screen"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Pick your topics.<br/>Make it personal.</strong><br/>
-      <sub>Study what you actually need to learn.</sub><br/><br/>
-      <img src="art/screenshots/04-edit-topics.png" width="200" alt="Topic picker"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="220">
-      <strong>Set your rhythm.<br/>Build in breaks.</strong><br/>
-      <sub>Usage windows and forced breaks, cycling all day.</sub><br/><br/>
-      <img src="art/screenshots/03-interval-timer-dialog.png" width="200" alt="Interval timer dialog"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Know how it works.<br/>No surprises.</strong><br/>
-      <sub>Every mode explained in plain language.</sub><br/><br/>
-      <img src="art/screenshots/12-help-dialog.png" width="200" alt="Help dialog"/>
-    </td>
-    <td align="center" width="220">
-      <strong>Still cursed.<br/>Skulls watching.</strong><br/>
-      <sub>Different image every time. Never the same scare.</sub><br/><br/>
-      <img src="art/screenshots/10-haunting-still-cursed-skulls.png" width="200" alt="Still cursed haunting screen - skulls"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+| | | | | |
+|:---:|:---:|:---:|:---:|:---:|
+| **Less scrolling.**<br/>**More living.**<br/><sub>Track usage. Set limits.<br/>Block the rot.</sub> | **Answer the question.**<br/>**Earn your time.**<br/><sub>One quiz before every<br/>blocked feed opens.</sub> | **Wrong answer.**<br/>**Face the haunting.**<br/><sub>Unskippable. Loud.<br/>Consequential.</sub> | **Still cursed.**<br/>**Skip the quiz.**<br/><sub>Cooldown fires immediately<br/>if you try again.</sub> | **Pick your topics.**<br/>**Make it personal.**<br/><sub>Study what you actually<br/>need to learn.</sub> |
+| <img src="art/screenshots/13-home-daily-grace-window.png" width="160"/> | <img src="art/screenshots/05-quiz-programming.png" width="160"/> | <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="160"/> | <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="160"/> | <img src="art/screenshots/04-edit-topics.png" width="160"/> |
+</p>
 
 ```
 +-----------------------+  +-----------------------+  +-----------------------+
