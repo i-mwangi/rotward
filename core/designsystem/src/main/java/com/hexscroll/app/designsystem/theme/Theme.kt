@@ -1,56 +1,46 @@
 package com.hexscroll.app.designsystem.theme
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.ui.platform.LocalContext
 
-private val HexScrollDarkColorScheme = darkColorScheme(
-    primary                = CrimsonAccent,
-    onPrimary              = BoneWhite,
+private val ValorDarkScheme = darkColorScheme(
+    primary                = ValorCrimson,
+    onPrimary              = ValorWhite,
     primaryContainer       = DeepCrimson,
-    onPrimaryContainer     = TextPrimary,
-    secondary              = EmeraldPass,
-    onSecondary            = BackgroundDark,
+    onPrimaryContainer     = ValorWhite,
+    secondary              = ValorSuccess,
+    onSecondary            = ValorBlack,
     secondaryContainer     = EmeraldContainer,
-    onSecondaryContainer   = EmeraldPass,
+    onSecondaryContainer   = ValorSuccess,
     tertiary               = AmberWarn,
-    onTertiary             = BackgroundDark,
-    background             = BackgroundDark,
-    onBackground           = OnBackgroundDark,
-    surface                = SurfaceDark,
-    onSurface              = OnSurfaceDark,
-    surfaceVariant         = SurfaceContainerHighDark,
-    onSurfaceVariant       = OnSurfaceVariantDark,
-    surfaceContainer       = SurfaceContainerDark,
-    surfaceContainerHigh   = SurfaceContainerHighDark,
-    surfaceContainerHighest= SurfaceContainerHighestDark,
-    outline                = OutlineDark,
-    outlineVariant         = OutlineVariantDark,
-    error                  = CrimsonAccent,
-    onError                = BoneWhite,
+    onTertiary             = ValorBlack,
+    background             = ValorBlack,
+    onBackground           = ValorWhite,
+    surface                = ValorSurface,
+    onSurface              = ValorWhite,
+    surfaceVariant         = ValorSurfaceVariant,
+    onSurfaceVariant       = ValorMuted,
+    surfaceContainer       = ValorSurface,
+    surfaceContainerHigh   = ValorSurfaceVariant,
+    surfaceContainerHighest= ValorSurfaceVariant,
+    outline                = ValorOutline,
+    outlineVariant         = ValorOutline,
+    error                  = ValorCrimson,
+    onError                = ValorWhite,
 )
 
-private val HexScrollLightColorScheme = lightColorScheme(
+private val ValorLightScheme = lightColorScheme(
     primary                = CrimsonAccentLight,
     onPrimary              = BackgroundLight,
-    primaryContainer       = CrimsonAccentLight,
-    onPrimaryContainer     = BackgroundLight,
-    secondary              = EmeraldPass,
-    onSecondary            = BackgroundLight,
     background             = BackgroundLight,
     onBackground           = OnBackgroundLight,
     surface                = SurfaceLight,
     onSurface              = OnSurfaceLight,
     surfaceVariant         = SurfaceContainerHighLight,
     onSurfaceVariant       = OnSurfaceVariantLight,
-    surfaceContainer       = SurfaceContainerLight,
-    surfaceContainerHigh   = SurfaceContainerHighLight,
     outline                = OutlineLight,
     error                  = CrimsonAccentLight,
     onError                = BackgroundLight,
@@ -59,18 +49,11 @@ private val HexScrollLightColorScheme = lightColorScheme(
 @Composable
 fun HexScrollTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     hauntColors: HauntColors = HauntColors(),
     content: @Composable () -> Unit,
 ) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-        darkTheme -> HexScrollDarkColorScheme
-        else -> HexScrollLightColorScheme
-    }
+    val colorScheme = if (darkTheme) ValorDarkScheme else ValorLightScheme
     CompositionLocalProvider(LocalHauntColors provides hauntColors) {
         MaterialTheme(
             colorScheme = colorScheme,

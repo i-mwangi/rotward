@@ -5,8 +5,9 @@ import androidx.compose.ui.text.font.FontWeight
 import com.hexscroll.app.designsystem.R
 
 val Montserrat = FontFamily(
-    Font(R.font.montserrat_regular, FontWeight.Normal),
-    Font(R.font.montserrat_medium, FontWeight.Medium),
-    Font(R.font.montserrat_semibold, FontWeight.SemiBold),
-    Font(R.font.montserrat_bold, FontWeight.Bold),
+    Font(R.font.montserrat_regular,   FontWeight.Normal),
+    Font(R.font.montserrat_medium,    FontWeight.Medium),
+    Font(R.font.montserrat_semibold,  FontWeight.SemiBold),
+    Font(R.font.montserrat_bold,      FontWeight.Bold),
+    Font(R.font.montserrat_extrabold, FontWeight.ExtraBold),
 )
