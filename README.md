@@ -168,7 +168,26 @@ HexScroll/
 
 ## Screenshots
 
-*Screenshots coming soon*
+<p align="center">
+  <img src="art/screenshots/01-home-block-all.png" width="200" alt="Home screen - Block All mode"/>
+  <img src="art/screenshots/13-home-daily-grace-window.png" width="200" alt="Home screen - Daily Limit with grace window"/>
+  <img src="art/screenshots/11-home-off-mode.png" width="200" alt="Home screen - Off mode"/>
+</p>
+<p align="center">
+  <img src="art/screenshots/05-quiz-programming.png" width="200" alt="Quiz overlay - Programming and CS"/>
+  <img src="art/screenshots/14-quiz-languages.png" width="200" alt="Quiz overlay - Languages"/>
+  <img src="art/screenshots/08-quiz-science-timer-red.png" width="200" alt="Quiz overlay - timer going red"/>
+</p>
+<p align="center">
+  <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="200" alt="Haunting - Still Cursed with pumpkin"/>
+  <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="200" alt="Haunting - Wrong Answer with bats"/>
+  <img src="art/screenshots/10-haunting-still-cursed-skulls.png" width="200" alt="Haunting - Still Cursed with skulls"/>
+</p>
+<p align="center">
+  <img src="art/screenshots/04-edit-topics.png" width="200" alt="Topic picker - 3 selected"/>
+  <img src="art/screenshots/02-daily-limit-dialog.png" width="200" alt="Set Daily Limit dialog"/>
+  <img src="art/screenshots/12-help-dialog.png" width="200" alt="How HexScroll Works dialog"/>
+</p>
 
 ```
 +-----------------------+  +-----------------------+  +-----------------------+
