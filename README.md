@@ -182,7 +182,7 @@ HexScroll/
     <td align="center"><img src="art/screenshots/cards/card-04-topics.png" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><img src="art/screenshots/cards/card-07-science.png" width="220"></td>
+    <td></td>
     <td align="center"><img src="art/screenshots/cards/card-12-help.png" width="220"></td>
     <td align="center"><img src="art/screenshots/cards/card-14-languages.png" width="220"></td>
     <td></td>
