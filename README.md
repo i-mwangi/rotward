@@ -168,26 +168,59 @@ HexScroll/
 
 ## Screenshots
 
-<p align="center">
-  <img src="art/screenshots/01-home-block-all.png" width="200" alt="Home screen - Block All mode"/>
-  <img src="art/screenshots/13-home-daily-grace-window.png" width="200" alt="Home screen - Daily Limit with grace window"/>
-  <img src="art/screenshots/11-home-off-mode.png" width="200" alt="Home screen - Off mode"/>
-</p>
-<p align="center">
-  <img src="art/screenshots/05-quiz-programming.png" width="200" alt="Quiz overlay - Programming and CS"/>
-  <img src="art/screenshots/14-quiz-languages.png" width="200" alt="Quiz overlay - Languages"/>
-  <img src="art/screenshots/08-quiz-science-timer-red.png" width="200" alt="Quiz overlay - timer going red"/>
-</p>
-<p align="center">
-  <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="200" alt="Haunting - Still Cursed with pumpkin"/>
-  <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="200" alt="Haunting - Wrong Answer with bats"/>
-  <img src="art/screenshots/10-haunting-still-cursed-skulls.png" width="200" alt="Haunting - Still Cursed with skulls"/>
-</p>
-<p align="center">
-  <img src="art/screenshots/04-edit-topics.png" width="200" alt="Topic picker - 3 selected"/>
-  <img src="art/screenshots/02-daily-limit-dialog.png" width="200" alt="Set Daily Limit dialog"/>
-  <img src="art/screenshots/12-help-dialog.png" width="200" alt="How HexScroll Works dialog"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <strong>Less scrolling.<br/>More living.</strong><br/>
+      <sub>Track usage. Set limits. Block the rot.</sub><br/><br/>
+      <img src="art/screenshots/13-home-daily-grace-window.png" width="200" alt="Home screen"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Answer the question.<br/>Earn your time.</strong><br/>
+      <sub>One quiz stands between you and the feed.</sub><br/><br/>
+      <img src="art/screenshots/05-quiz-programming.png" width="200" alt="Quiz overlay"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Wrong answer.<br/>Face the haunting.</strong><br/>
+      <sub>Unskippable. Loud. Consequential.</sub><br/><br/>
+      <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="200" alt="Haunting screen - wrong answer"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <strong>Choose your cap.<br/>Keep your day.</strong><br/>
+      <sub>Set a daily minute limit. App handles the stop.</sub><br/><br/>
+      <img src="art/screenshots/02-daily-limit-dialog.png" width="200" alt="Daily limit dialog"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Still cursed.<br/>Skip the quiz.</strong><br/>
+      <sub>Cooldown fires immediately if you try again.</sub><br/><br/>
+      <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="200" alt="Still cursed haunting screen"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Pick your topics.<br/>Make it personal.</strong><br/>
+      <sub>Study what you actually need to learn.</sub><br/><br/>
+      <img src="art/screenshots/04-edit-topics.png" width="200" alt="Topic picker"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <strong>Set your rhythm.<br/>Build in breaks.</strong><br/>
+      <sub>Usage windows and forced breaks, cycling all day.</sub><br/><br/>
+      <img src="art/screenshots/03-interval-timer-dialog.png" width="200" alt="Interval timer dialog"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Know how it works.<br/>No surprises.</strong><br/>
+      <sub>Every mode explained in plain language.</sub><br/><br/>
+      <img src="art/screenshots/12-help-dialog.png" width="200" alt="Help dialog"/>
+    </td>
+    <td align="center" width="220">
+      <strong>Still cursed.<br/>Skulls watching.</strong><br/>
+      <sub>Different image every time. Never the same scare.</sub><br/><br/>
+      <img src="art/screenshots/10-haunting-still-cursed-skulls.png" width="200" alt="Still cursed haunting screen - skulls"/>
+    </td>
+  </tr>
+</table>
 
 ```
 +-----------------------+  +-----------------------+  +-----------------------+
