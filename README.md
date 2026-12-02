@@ -170,13 +170,25 @@ HexScroll/
 
 <table>
   <tr>
-    <td align="center"><img src="art/screenshots/cards/card-01-home.png" width="200"></td>
-    <td align="center"><img src="art/screenshots/cards/card-02-quiz.png" width="200"></td>
-    <td align="center"><img src="art/screenshots/cards/card-03-haunt-bats.png" width="200"></td>
-    <td align="center"><img src="art/screenshots/cards/card-04-haunt-pumpkin.png" width="200"></td>
-    <td align="center"><img src="art/screenshots/cards/card-05-topics.png" width="200"></td>
+    <td align="center"><img src="art/screenshots/cards/card-13-home.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-05-quiz.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-09-bats.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-06-pumpkin.png" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="art/screenshots/cards/card-10-skulls.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-02-daily-limit.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-03-interval-timer.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-04-topics.png" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="art/screenshots/cards/card-07-science.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-12-help.png" width="220"></td>
+    <td align="center"><img src="art/screenshots/cards/card-14-languages.png" width="220"></td>
+    <td></td>
   </tr>
 </table>
+
 ---
 
 ## Install
