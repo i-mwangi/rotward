@@ -168,13 +168,35 @@ HexScroll/
 
 ## Screenshots
 
-<p align="center">
-| | | | | |
-|:---:|:---:|:---:|:---:|:---:|
-| **Less scrolling.**<br/>**More living.**<br/><sub>Track usage. Set limits.<br/>Block the rot.</sub> | **Answer the question.**<br/>**Earn your time.**<br/><sub>One quiz before every<br/>blocked feed opens.</sub> | **Wrong answer.**<br/>**Face the haunting.**<br/><sub>Unskippable. Loud.<br/>Consequential.</sub> | **Still cursed.**<br/>**Skip the quiz.**<br/><sub>Cooldown fires immediately<br/>if you try again.</sub> | **Pick your topics.**<br/>**Make it personal.**<br/><sub>Study what you actually<br/>need to learn.</sub> |
-| <img src="art/screenshots/13-home-daily-grace-window.png" width="160"/> | <img src="art/screenshots/05-quiz-programming.png" width="160"/> | <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="160"/> | <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="160"/> | <img src="art/screenshots/04-edit-topics.png" width="160"/> |
-</p>
-
+<table>
+  <tr>
+    <td align="center">
+      <strong>Less scrolling.<br>More living.</strong><br>
+      <em>Track usage. Set limits. Block the rot.</em><br><br>
+      <img src="art/screenshots/13-home-daily-grace-window.png" width="160">
+    </td>
+    <td align="center">
+      <strong>Answer the question.<br>Earn your time.</strong><br>
+      <em>One quiz before every blocked feed opens.</em><br><br>
+      <img src="art/screenshots/05-quiz-programming.png" width="160">
+    </td>
+    <td align="center">
+      <strong>Wrong answer.<br>Face the haunting.</strong><br>
+      <em>Unskippable. Loud. Consequential.</em><br><br>
+      <img src="art/screenshots/09-haunting-wrong-answer-bats.png" width="160">
+    </td>
+    <td align="center">
+      <strong>Still cursed.<br>Skip the quiz.</strong><br>
+      <em>Cooldown fires immediately if you try again.</em><br><br>
+      <img src="art/screenshots/06-haunting-still-cursed-pumpkin.png" width="160">
+    </td>
+    <td align="center">
+      <strong>Pick your topics.<br>Make it personal.</strong><br>
+      <em>Study what you actually need to learn.</em><br><br>
+      <img src="art/screenshots/04-edit-topics.png" width="160">
+    </td>
+  </tr>
+</table>
 ```
 +-----------------------+  +-----------------------+  +-----------------------+
 |                       |  |                       |  |                       |
