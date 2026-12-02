@@ -168,22 +168,26 @@ HexScroll/
 
 ## Screenshots
 
-<p>
-<img src="art/screenshots/cards/card-13-home.png" width="220">
-<img src="art/screenshots/cards/card-05-quiz.png" width="220">
-<img src="art/screenshots/cards/card-09-bats.png" width="220">
-<img src="art/screenshots/cards/card-06-pumpkin.png" width="220">
-</p>
-<p>
-<img src="art/screenshots/cards/card-10-skulls.png" width="220">
-<img src="art/screenshots/cards/card-02-daily-limit.png" width="220">
-<img src="art/screenshots/cards/card-03-interval-timer.png" width="220">
-<img src="art/screenshots/cards/card-04-topics.png" width="220">
-</p>
-<p align="center">
-<img src="art/screenshots/cards/card-12-help.png" width="220">
-<img src="art/screenshots/cards/card-14-languages.png" width="220">
-</p>
+<table style="border-collapse:collapse;border:none;background:none">
+  <tr style="border:none;padding:4px;background:none">
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-13-home.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-05-quiz.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-09-bats.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-06-pumpkin.png" width="215"></td>
+  </tr>
+  <tr style="border:none;padding:4px;background:none">
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-10-skulls.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-02-daily-limit.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-03-interval-timer.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"><img src="art/screenshots/cards/card-04-topics.png" width="215"></td>
+  </tr>
+  <tr style="border:none;padding:4px;background:none">
+    <td style="border:none;padding:4px;background:none"></td>
+    <td style="border:none;padding:4px;background:none" align="center"><img src="art/screenshots/cards/card-12-help.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none" align="center"><img src="art/screenshots/cards/card-14-languages.png" width="215"></td>
+    <td style="border:none;padding:4px;background:none"></td>
+  </tr>
+</table>
 
 ---
 
