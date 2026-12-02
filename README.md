@@ -197,16 +197,6 @@ HexScroll/
     </td>
   </tr>
 </table>
-```
-+-----------------------+  +-----------------------+  +-----------------------+
-|                       |  |                       |  |                       |
-|   Home Screen         |  |   Quiz Overlay        |  |   Haunting Screen     |
-|   Donut ring +        |  |   20s timer bar +     |  |   Glitch text +       |
-|   mode cards          |  |   4 answer options    |  |   spooky image        |
-|                       |  |                       |  |                       |
-+-----------------------+  +-----------------------+  +-----------------------+
-```
-
 ---
 
 ## Install
